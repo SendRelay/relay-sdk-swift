@@ -2,6 +2,8 @@
 
 Official [SendRelay](https://sendrelay.com.ng) SDK for iOS and macOS: show a delivery's status, the rider on a map and a live arrival time.
 
+Using a coding agent? Point it at the [integration guide](https://docs.sendrelay.com.ng/agents/integrate.md).
+
 ## Install
 
 In Xcode: **File → Add Package Dependencies…**, then `https://github.com/SendRelay/relay-sdk-swift`. Or in `Package.swift`:
